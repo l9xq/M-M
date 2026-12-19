@@ -1,0 +1,120 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>دعوة مصطفى ومنة</title>
+<meta name="claude:search" content="Arabic wedding invitation website with a scroll that flows from a sealed burgundy envelope, to a live countdown, the invitation text, event details with a map link, and a closing scene. Burgundy, gold and cream with doves, a gramophone, lanterns and a chandelier. Background music plays after the first tap.">
+<style>
+/* Layout: five full-width scenes stacked in one column; each scene fades in over the one above so the scroll reads as one continuous piece. */
+:root{
+  --paper:#f7f2e7;
+  --navy:#5a1228;
+  --gold:#c9a45c;
+  --w:min(100vw,560px);
+}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--navy);overflow-x:hidden}
+.page{width:100%;display:flex;flex-direction:column;container-type:inline-size}
+.scene{position:relative;width:100%;container-type:inline-size;--f:calc(100cqw*.22)}
+.scene img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.scene+.scene{
+  margin-top:calc(var(--f)*-1);
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 var(--f));
+          mask-image:linear-gradient(to bottom,transparent 0,#000 var(--f));
+}
+#s3{--f:calc(100cqw*.34)}
+#s1{height:calc(100svh + var(--f))}
+#s1 img{height:100%;object-fit:cover;object-position:50% 40%}
+#s1{z-index:1}#s2{z-index:2}#s3{z-index:3}#s4{z-index:4}#s5{z-index:5}
+
+/* live countdown placed over the blanked digits of scene 2 */
+html.locked,html.locked body{overflow:hidden;height:100%;touch-action:none}
+#open{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#open:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+.inv{position:absolute;left:19.3%;width:67%;top:9.9%;height:10.9%;border:0;padding:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.inv:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#dua{position:fixed;left:0;right:0;top:50%;z-index:50;display:flex;justify-content:center;padding:0 max(24px,env(safe-area-inset-left,0px));pointer-events:none;transform:translateY(-50%)}
+#dua p{margin:0;max-width:30ch;text-align:center;direction:rtl;font-family:'Amiri','Noto Naskh Arabic',serif;font-size:clamp(22px,6.2vw,34px);line-height:1.8;color:var(--navy);text-shadow:0 0 12px var(--paper),0 0 24px var(--paper),0 0 36px var(--paper);opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease}
+#dua p.on{opacity:1;transform:none}
+.cd{position:absolute;top:57.8%;transform:translate(-50%,-50%);
+  font-family:'Amiri','Noto Naskh Arabic',Georgia,serif;font-size:11.6cqw;line-height:1;
+  color:var(--navy);direction:ltr;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.cd.c{padding-bottom:.06em}
+
+/* map hit area over the baked-in button of scene 4 */
+.map{position:absolute;left:33.4%;width:33.4%;top:85.2%;height:5.4%;display:block;border-radius:2cqw;
+  -webkit-tap-highlight-color:transparent}
+.map:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&display=swap">
+
+<main class="page">
+  <section class="scene" id="s1"><img src="s1.jpg" alt="" width="1080" height="1920"><button id="open" type="button" aria-label="فتح الدعوة"></button></section>
+
+  <section class="scene" id="s2">
+    <img src="s2.jpg" alt="" width="1080" height="1920">
+    <span class="cd" id="d" style="left:28%;transform:translate(-100%,-50%)">0</span>
+    <span class="cd c" style="left:30.6%">:</span>
+    <span class="cd" id="h" style="left:39.4%">00</span>
+    <span class="cd c" style="left:47.2%">:</span>
+    <span class="cd" id="m" style="left:56%">00</span>
+    <span class="cd c" style="left:63.9%">:</span>
+    <span class="cd" id="s" style="left:72.2%">00</span>
+  </section>
+
+  <section class="scene" id="s3"><img src="s3.jpg" alt="" width="1080" height="1920"></section>
+
+  <section class="scene" id="s4">
+    <img src="s4.jpg" alt="" width="1080" height="1920">
+    <a class="map" href="https://www.google.com/maps/place/%D9%82%D8%A7%D8%B9%D9%87+%D8%B1%D9%8A%D8%AA%D8%A7%D8%AC%E2%80%AD/@30.8070625,31.1928125,17z/data=!3m1!4b1!4m6!3m5!1s0x14f7bf0004f9a725:0xe25a7d8856e2696f!8m2!3d30.8070625!4d31.1928125!16s%2Fg%2F11w2gdxs5x?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" aria-label="مكان القاعة"></a>
+  </section>
+
+  <section class="scene" id="s5"><img src="s5.jpg" alt="" width="1080" height="1920"><button class="inv" id="inv" type="button" aria-label="عرض دعوة العروسين"></button></section>
+</main>
+
+<div id="dua" aria-live="polite"><p id="duaText"></p></div>
+<audio id="bg" src="music.mp3" loop preload="auto"></audio>
+
+<script>
+(function(){
+  var target=new Date('2027-01-21T16:00:00+02:00').getTime();
+  var D=document.getElementById('d'),H=document.getElementById('h'),M=document.getElementById('m'),S=document.getElementById('s');
+  function p(n){return n<10?'0'+n:''+n}
+  function tick(){
+    var t=Math.max(0,Math.floor((target-Date.now())/1000));
+    D.textContent=Math.floor(t/86400);
+    H.textContent=p(Math.floor(t%86400/3600));
+    M.textContent=p(Math.floor(t%3600/60));
+    S.textContent=p(t%60);
+  }
+  tick();setInterval(tick,1000);
+
+  var duas=['بارك الله لكما، وبارك عليكما، وجمع بينكما في خير.',
+  'اللهم بارك لهما في زواجهما، واجعل المودة والرحمة عنوان بيتهما.',
+  'اللهم اجمع بينهما في خير، واصرف عنهما كل سوء ومكروه.',
+  'اللهم اجعل زواجهما قرة عين لهما، وبارك في عمرهما ورزقهما.',
+  'اللهم ارزقهما السكينة والطمأنينة، واجعل بيتهما عامرًا بذكرك.',
+  'اللهم اجعل بينهما مودة لا تفتر، ورحمة لا تنقطع، وتفاهمًا يدوم.',
+  'اللهم اكتب لهما الخير حيث كان، ثم ارضهما به.',
+  'اللهم بارك في أيامهما القادمة، واجعلها بداية لكل فرح وتوفيق.',
+  'اللهم اجعلهما لبعضهما سندًا وأمانًا في كل حال.',
+  'اللهم افتح عليهما أبواب الرزق والبركة من حيث لا يحتسبان.'];
+  var dt=document.getElementById('duaText'),dTimer=null,di=0;
+  function showDuas(){
+    clearTimeout(dTimer);
+    dt.textContent=duas[di];di=(di+1)%duas.length;
+    dt.classList.add('on');
+    dTimer=setTimeout(function(){dt.classList.remove('on')},4000);
+  }
+  document.getElementById('inv').addEventListener('click',showDuas);
+  var a=document.getElementById('bg'),root=document.documentElement;
+  root.classList.add('locked');
+  document.getElementById('open').addEventListener('click',function(){
+    root.classList.remove('locked');
+    try{var r=a.play();if(r&&r.catch)r.catch(function(){})}catch(e){}
+    var s2=document.getElementById('s2');
+    window.scrollTo({top:s2.getBoundingClientRect().top+window.scrollY,behavior:'smooth'});
+  });
+})();
+</script>
+
+</body></html>
